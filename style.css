@@ -1,0 +1,16 @@
+:root {
+    --primary-color: #473472;
+    --secondary-color: #53629E;
+    --accent-color: #87BAC3;
+    --background-color: #D6F4ED;
+    --text-dark: #232323;
+    --text-light: #FFFFFF;
+    --body-font: 'DM Sans', sans-serif;
+    --heading-font: 'Sora', sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-dark);
+    scroll-behavior: smooth;
+}
